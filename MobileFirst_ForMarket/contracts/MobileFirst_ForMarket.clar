@@ -419,7 +419,6 @@
         (ok true)
     )
 )
-
 ;; Register as agent/merchant
 (define-public (register-agent 
     (name (string-ascii 50))
