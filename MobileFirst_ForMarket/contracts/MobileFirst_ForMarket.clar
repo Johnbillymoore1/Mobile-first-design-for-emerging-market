@@ -471,7 +471,6 @@
         (ok true)
     )
 )
-
 ;; Unlock account
 (define-public (unlock-account (user principal))
     (let
