@@ -188,7 +188,6 @@
         (ok true)
     )
 )
-
 ;; Deposit funds (cash-in via agent or direct)
 (define-public (deposit (amount uint) (timestamp uint))
     (let
