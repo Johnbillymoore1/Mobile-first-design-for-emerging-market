@@ -55,7 +55,6 @@
         total-amount: uint
     }
 )
-
 ;; Transaction history (lightweight for mobile)
 (define-map transactions
     uint ;; transaction-id
