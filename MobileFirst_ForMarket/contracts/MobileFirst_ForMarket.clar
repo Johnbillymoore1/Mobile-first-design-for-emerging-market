@@ -374,7 +374,6 @@
         (ok payment-amount)
     )
 )
-
 ;; Set savings goal
 (define-public (create-savings-goal 
     (target-amount uint) 
