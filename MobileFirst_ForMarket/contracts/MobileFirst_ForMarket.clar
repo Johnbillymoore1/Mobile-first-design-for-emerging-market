@@ -47,7 +47,6 @@
         failed-pin-attempts: uint
     }
 )
-
 ;; Daily transaction tracking (resets every 24 hours)
 (define-map daily-limits
     {user: principal, day: uint} ;; day = timestamp / 86400
