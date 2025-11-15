@@ -102,7 +102,6 @@
         is-active: bool
     }
 )
-
 ;; Agent/merchant accounts (for cash-in/cash-out points)
 (define-map agents
     principal
