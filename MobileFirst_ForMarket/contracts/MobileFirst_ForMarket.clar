@@ -266,7 +266,6 @@
         (ok tx-id)
     )
 )
-
 ;; Withdraw funds (cash-out via agent)
 (define-public (withdraw (amount uint) (timestamp uint))
     (let
